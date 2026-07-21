@@ -1,0 +1,6 @@
+{
+  "name": "ToonHub",
+  "description": "A stunning interactive character-figurine 3D carousel with fluid transitions and bold typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
